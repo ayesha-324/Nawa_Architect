@@ -1,0 +1,86 @@
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes easeIn {
+    from {
+      opacity: 0;
+      transform: translateY(22px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes focusPhoto {
+    from {
+      opacity: 0.45;
+      scale: 1.045;
+    }
+    to {
+      opacity: 1;
+      scale: 1;
+    }
+  }
+  @keyframes wipe {
+    from {
+      clip-path: inset(0 0 13% 0);
+      opacity: 0.4;
+    }
+    to {
+      clip-path: inset(0);
+      opacity: 1;
+    }
+  }
+  .back {
+    animation: focusPhoto 1.5s cubic-bezier(0.22, 0.7, 0.2, 1);
+  }
+  .intro > * {
+    animation: easeIn 0.85s cubic-bezier(0.22, 0.7, 0.2, 1) backwards;
+  }
+  .intro h1 {
+    animation-delay: 0.09s;
+  }
+  .intro p {
+    animation-delay: 0.18s;
+  }
+  .intro .gold {
+    animation-delay: 0.27s;
+  }
+  #projects > .row,
+  .project,
+  .split > *,
+  footer > * {
+    transition:
+      transform 0.85s cubic-bezier(0.22, 0.7, 0.2, 1),
+      opacity 0.75s,
+      clip-path 1s cubic-bezier(0.22, 0.7, 0.2, 1);
+  }
+  .grid .project:nth-child(2) {
+    transition-delay: 0.11s;
+  }
+  .grid .project:nth-child(3) {
+    transition-delay: 0.22s;
+  }
+  .split > img {
+    clip-path: inset(0);
+  }
+  .waiting:not(:focus-within) {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  .split > img.waiting {
+    clip-path: inset(0 0 18% 0);
+  }
+  #services > img:not(.waiting) {
+    animation: wipe 0.68s ease-out;
+  }
+  .item p,
+  dialog[open] article {
+    animation: easeIn 0.38s ease-out;
+  }
+  .film button,
+  .controls button {
+    transition:
+      opacity 0.35s,
+      border-color 0.35s,
+      background 0.35s;
+  }
+}

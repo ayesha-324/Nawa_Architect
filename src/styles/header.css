@@ -1,0 +1,106 @@
+#home {
+  position: relative;
+  isolation: isolate;
+  background: #17222b;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: clamp(665px, 86svh, 960px);
+  padding: 0 var(--edge);
+}
+.back,
+#home:before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% center;
+  z-index: -2;
+}
+#home:before {
+  content: "";
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      #0a1016c9,
+      rgba(10, 17, 23, 0.52) 32%,
+      transparent 71%
+    ),
+    linear-gradient(#09121c85, transparent 30%, transparent 68%, #050c13a3);
+}
+header,
+.row,
+.bottom,
+.contacts {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header {
+  height: 98px;
+  border-bottom: 1px solid #ffffff42;
+  position: relative;
+  z-index: 2;
+}
+.brand {
+  gap: 11px;
+  line-height: 1;
+}
+.brand img {
+  width: 49px;
+}
+.brand span {
+  font-size: 1.75rem;
+  font-weight: 650;
+  letter-spacing: 0.17em;
+}
+.brand small {
+  font-size: 0.67rem;
+  display: block;
+  letter-spacing: 0.37em;
+  margin: 6px 0 0 2px;
+  font-weight: 500;
+}
+nav {
+  display: flex;
+  gap: clamp(22px, 3vw, 58px);
+  font-size: 0.94rem;
+  font-weight: 550;
+}
+nav a {
+  padding: 9px 0;
+  border-bottom: 2px solid transparent;
+}
+nav a:first-child,
+nav a:hover {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+.outline,
+.gold {
+  font-weight: 700;
+  font-size: 0.94rem;
+  border-radius: 3px;
+  transition: 0.2s;
+}
+.outline {
+  padding: 13px 21px;
+  border: 1px solid #e6c696;
+}
+.outline:hover,
+.gold {
+  color: #171d20;
+  background: var(--gold);
+}
+.gold {
+  padding: 17px 26px;
+}
+.gold:hover {
+  background: #f3d5a9;
+  box-shadow: 0 4px 18px #15191a26;
+}
+.mobile {
+  display: none;
+}

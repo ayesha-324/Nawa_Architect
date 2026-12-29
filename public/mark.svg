@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 60">
+<title>NAWA monogram</title>
+<defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#ffebbb"/><stop offset=".5" stop-color="#d9ac70"/><stop offset="1" stop-color="#ffdfaa"/></linearGradient></defs>
+<g fill="url(#metal)">
+<path d="M3 56V4h2l32 37 3-7L52 3h1l21 53H63L49 19 34 57h-1L6 24v32Z"/>
+<path d="M12 4h10l14 17V4h3v26l-2 5Z M12 56V35l8 10v11Z M40 56l9-23 2 5-7 18Z"/>
+</g></svg>

@@ -1,0 +1,139 @@
+/* Featured work */
+#home {
+  min-height: clamp(690px, 95svh, 1050px);
+}
+#home:before {
+  background: linear-gradient(110deg, #0b1419f0, #10191dcf 54%, #10191df0);
+}
+.heroPair {
+  display: grid;
+  grid-template-columns: 53fr 47fr;
+  align-items: center;
+  gap: 3vw;
+  flex: 1;
+  padding: 32px 0;
+}
+.intro {
+  padding: 20px 0;
+  margin: 0;
+}
+.intro h1 {
+  font-size: clamp(3.5rem, 6.65vw, 7.5rem);
+}
+.featured {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: clamp(430px, 62svh, 760px);
+  justify-self: end;
+  cursor: zoom-in;
+}
+.featured img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  filter: saturate(0.85);
+}
+.featured span {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  color: white;
+  background: #101b20ed;
+  padding: 13px 21px;
+  font-size: 0.95rem;
+  font-weight: 550;
+}
+.featured span svg {
+  color: var(--gold);
+}
+.featured:hover span {
+  background: #0b1316;
+}
+.controls {
+  padding: 21px 0 28px;
+  border-top: 1px solid #fff3;
+}
+.film {
+  width: calc((100% - 3vw) * 0.47);
+  justify-content: center;
+}
+.controls .film button {
+  width: clamp(60px, 5vw, 92px);
+  aspect-ratio: 1.18;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .featured img {
+    animation: wipe 0.65s ease-out;
+  }
+}
+@media (max-width: 900px) {
+  .intro h1 {
+    font-size: 6.9vw;
+  }
+  .intro .eyebrow {
+    font-size: 0.7rem;
+  }
+  .intro p {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 720px) {
+  #home {
+    min-height: 0;
+  }
+  .heroPair {
+    display: contents;
+  }
+  header {
+    order: 0;
+  }
+  .featured {
+    order: 1;
+    margin: 22px auto 0;
+    height: clamp(305px, 46svh, 520px);
+  }
+  .featured span {
+    font-size: 0.85rem;
+    padding: 8px 14px;
+  }
+  .controls {
+    order: 2;
+    border: 0;
+    padding: 16px 0 24px;
+    justify-content: center;
+  }
+  .controls .track,
+  .controls > b,
+  .count {
+    display: none;
+  }
+  .controls button:nth-child(2) {
+    order: 3;
+  }
+  .film {
+    width: auto;
+    margin: 0 4px;
+    gap: 6px;
+  }
+  .controls .film button {
+    width: min(13vw, 66px);
+    aspect-ratio: 1;
+  }
+  .intro {
+    order: 3;
+    padding: 14px 0 40px;
+  }
+  .intro h1 {
+    font-size: clamp(2.8rem, 12vw, 4.9rem);
+    margin: 17px 0 10px;
+  }
+  .intro p {
+    margin-bottom: 18px;
+  }
+}

@@ -1,0 +1,34 @@
+.ask,
+.review button {
+  color: #78532a;
+  border-bottom: 1px solid #ba9c70;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 22px;
+  padding-bottom: 4px;
+}
+.process {
+  border-top: 1px solid #d8d8ce;
+}
+.process ol {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 0;
+  margin: 44px 0 0;
+  gap: 3%;
+}
+.process li {
+  border-top: 1px solid #cdb897;
+  padding-top: 26px;
+}
+.process svg {
+  color: #906732;
+  margin-bottom: 24px;
+}
+.process h3 {
+  font-size: clamp(1.5rem, 2vw, 2rem);
+}
+.process p {
+  margin-bottom: 0;
+}

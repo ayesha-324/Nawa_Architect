@@ -1,0 +1,34 @@
+footer {
+  background: #18201f;
+  color: white;
+  padding-block: 70px 32px;
+}
+footer h2 {
+  margin: 52px 0 30px;
+}
+.contacts {
+  justify-content: flex-start;
+  gap: 10%;
+  line-height: 1.7;
+}
+.contacts div {
+  display: grid;
+  gap: 8px;
+}
+footer svg {
+  color: var(--gold);
+  width: 20px;
+}
+footer a:hover {
+  color: var(--gold);
+}
+.bottom {
+  border-top: 1px solid #ffffff45;
+  margin-top: 60px;
+  padding-top: 30px;
+}
+.bottom div {
+  display: flex;
+  gap: 26px;
+  font-size: 0.92rem;
+}

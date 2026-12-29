@@ -1,0 +1,68 @@
+.intro {
+  margin: auto 0;
+  padding: 66px 0 55px;
+}
+.eyebrow,
+.caption {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+  font-size: 0.79rem;
+  color: #866132;
+}
+.intro .eyebrow,
+h1 span {
+  color: var(--gold);
+}
+h1 {
+  font-size: clamp(4.7rem, 6.9vw, 8.1rem);
+  line-height: 0.98;
+  margin: 30px 0 13px;
+  font-weight: 350;
+}
+.intro p {
+  color: #f6f6f5;
+  max-width: 490px;
+  font-size: 1.09rem;
+  line-height: 1.65;
+  margin: 0 0 30px;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 39px;
+  font-size: 0.86rem;
+  font-variant-numeric: tabular-nums;
+  color: #ddd;
+}
+.controls button {
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  border: 1px solid #ffffff9c;
+  justify-content: center;
+  color: white;
+}
+.controls button:hover {
+  background: #ffffff30;
+}
+.controls b {
+  margin-left: 16px;
+  color: white;
+}
+.track {
+  width: 120px;
+  background: #ffffff52;
+  height: 2px;
+}
+.track div {
+  height: 100%;
+  background: var(--gold);
+  transition: width 0.3s;
+}
+.caption {
+  margin-left: auto;
+  color: white;
+  font-size: 0.76rem;
+}

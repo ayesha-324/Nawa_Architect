@@ -1,0 +1,92 @@
+@media (max-width: 1050px) {
+  .contacts {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid.combined .project:nth-last-child(-n + 2) {
+    grid-column: span 1;
+  }
+  .grid.combined .project:nth-last-child(-n + 2) .frame,
+  .grid.drawings .frame {
+    aspect-ratio: 4/5;
+  }
+}
+@media (max-width: 720px) {
+  #home:before {
+    background:
+      linear-gradient(#080e17a6, transparent 22%, #0b1119a3 46%, #060b10db),
+      linear-gradient(90deg, #0c101847, transparent);
+  }
+  .pitch {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-bottom: 32px;
+  }
+  .contacts {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin: 32px 0;
+  }
+  .quick {
+    grid-template-columns: repeat(4, auto);
+  }
+  .quick strong {
+    grid-column: 1/-1;
+    margin: 0;
+  }
+  .grid,
+  .grid.drawings {
+    gap: 26px 14px;
+  }
+  .grid h3 {
+    font-size: 1.19rem;
+    margin: 12px 0 4px;
+  }
+  .grid .project {
+    align-self: start;
+  }
+  .grid svg {
+    display: none;
+  }
+  .grid small,
+  .filters button {
+    font-size: 0.81rem;
+  }
+  article {
+    padding: 9px;
+    gap: 6px;
+  }
+  article button {
+    padding: 7px;
+  }
+  article .gold {
+    font-size: 0.75rem;
+    padding: 11px 7px;
+    gap: 4px;
+  }
+  article .row svg,
+  .zoom svg {
+    width: 19px;
+  }
+  .zoom button:nth-child(2) {
+    width: 56px;
+  }
+  .stage {
+    height: 60svh;
+  }
+}
+@media (max-width: 420px) {
+  article .gold {
+    grid-column: 1/-1;
+  }
+  .zoom {
+    grid-column: 1/-1;
+    justify-content: center;
+  }
+  .stage {
+    height: 54svh;
+  }
+}

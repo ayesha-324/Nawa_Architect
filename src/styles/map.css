@@ -1,0 +1,19 @@
+#location{scroll-margin-top:36px}
+.localMap{position:relative;isolation:isolate;overflow:hidden;height:clamp(280px,23vw,370px);border-radius:8px;background:#eeece5}
+.streetPlan{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .25s ease}
+.localMap .studioPin{position:absolute;left:50%;bottom:50%;transform:translateX(-50%);flex-direction:column;gap:3px;filter:drop-shadow(0 2px 3px #1d241933)}
+.studioPin span{color:white;background:#172e2a;border-radius:5px;padding:8px 14px;white-space:nowrap}
+.studioPin:hover span{background:#385445}
+.zoomMap{position:absolute;right:12px;top:12px;display:grid;background:white;box-shadow:0 2px 8px #13282624;border-radius:5px;color:#172e2a}
+.zoomMap button{width:39px;height:39px;justify-content:center}
+.zoomMap button+button{border-top:1px solid #deded8}
+.zoomMap button:disabled{opacity:.4;cursor:default}
+.localMap .mapCredit,.localMap .mapCredit:hover{position:absolute;bottom:0;right:0;background:#ffffffed;padding:4px 7px;font-size:12px;color:#354942}
+.mapLinks .gold,.mapLinks .gold:hover{color:#182422;padding:12px 16px;font-size:.9rem}
+.openGoogle{width:fit-content;text-decoration:underline;text-underline-offset:4px}
+@media(prefers-reduced-motion:reduce){.streetPlan{transition:none}}
+.localMap .mapTarget{position:absolute;inset:0;display:block;cursor:pointer}
+.mapTarget:focus-visible{outline:3px solid #152b25;outline-offset:-4px;z-index:1}
+.mapTarget .studioPin{display:flex;align-items:center;line-height:1.45}
+.studioMap .addressLink{display:block;color:inherit;font-weight:400}
+.studioMap .addressLink:hover{text-decoration:underline;color:var(--gold)}

@@ -1,0 +1,84 @@
+@media (min-width: 721px) {
+  .grid .frame {
+    aspect-ratio: 1.04;
+  }
+  .grid .project:first-child .crop {
+    min-height: 0;
+    transform: scale(1.19);
+  }
+  .grid .project:first-child:hover .crop {
+    transform: scale(1.23);
+  }
+}
+@media (max-width: 970px) {
+  .film .caption {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  #home {
+    min-height: max(665px, 100svh);
+  }
+  #home:before {
+    background:
+      linear-gradient(#0b1527a1, transparent 20%, #11151966 40%, #070c11db 88%),
+      linear-gradient(90deg, #09111666, transparent);
+  }
+  header {
+    height: 82px;
+  }
+  .brand img {
+    width: 42px;
+  }
+  .brand span {
+    font-size: 1.44rem;
+  }
+  .brand small {
+    font-size: 0.48rem;
+  }
+  .outline {
+    padding: 10px 8px;
+  }
+  h1 {
+    font-size: clamp(2.82rem, 13vw, 5rem);
+    margin: 24px 0 15px;
+  }
+  .intro {
+    padding: 105px 0 50px;
+  }
+  .intro p {
+    max-width: 340px;
+  }
+  .controls {
+    padding-bottom: 30px;
+    gap: 7px;
+  }
+  .controls .film button {
+    width: clamp(46px, 13.6vw, 80px);
+    aspect-ratio: 1.23;
+  }
+  .film {
+    gap: 6px;
+  }
+  .controls .track {
+    width: 8vw;
+  }
+  .controls b {
+    margin-left: 3px;
+  }
+}
+@media (max-width: 390px) {
+  .controls > b,
+  .controls .track {
+    display: none;
+  }
+  .controls {
+    font-size: 0;
+  }
+  .outline {
+    font-size: 0.72rem;
+  }
+  .mobile {
+    margin-left: 10px;
+  }
+}

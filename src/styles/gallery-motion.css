@@ -1,0 +1,35 @@
+@media (prefers-reduced-motion: no-preference) {
+  .project .frame {
+    clip-path: inset(0);
+    transition: clip-path 1s cubic-bezier(0.18, 0.73, 0.29, 1);
+  }
+  .project.waiting .frame {
+    clip-path: inset(0 0 22% 0);
+  }
+  .grid .project:nth-child(4n + 2) {
+    transition-delay: 0.07s;
+  }
+  .grid .project:nth-child(4n + 3) {
+    transition-delay: 0.14s;
+  }
+  .grid .project:nth-child(4n + 4) {
+    transition-delay: 0.21s;
+  }
+  .stage {
+    animation: easeIn 0.32s ease-out;
+  }
+  .contacts a {
+    transition:
+      color 0.25s,
+      transform 0.3s;
+  }
+  .contacts a:hover {
+    transform: translateY(-2px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project .art {
+    transition: none;
+  }
+}
+

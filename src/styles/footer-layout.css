@@ -1,0 +1,50 @@
+footer {
+  background: linear-gradient(120deg, #1a2424, #111819);
+  padding-block: 65px 28px;
+}
+.pitch {
+  justify-content: space-between;
+  gap: 25px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid #fff3;
+}
+.pitch h2 {
+  margin: 0;
+  font-weight: 340;
+}
+.pitch .gold {
+  flex: none;
+}
+.pitch .gold:hover {
+  color: #181c1b;
+}
+.pitch .gold svg {
+  color: inherit;
+}
+.contacts {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 1.1fr 0.8fr 1.3fr 1.3fr;
+  gap: 3%;
+  margin: 55px 0;
+}
+.contacts strong {
+  display: block;
+  color: var(--gold);
+  text-transform: uppercase;
+  font-size: 0.76rem;
+  letter-spacing: 0.18em;
+  margin-bottom: 10px;
+}
+.contacts a {
+  width: fit-content;
+}
+.contacts .brand {
+  align-items: center;
+}
+.contacts > div:last-child a {
+  align-items: flex-start;
+}
+.bottom {
+  margin-top: 0;
+}

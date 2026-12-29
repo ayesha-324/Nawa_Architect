@@ -1,0 +1,32 @@
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: center;
+  border-top: 1px solid #d8d8ce;
+}
+.split > img {
+  width: 100%;
+  height: clamp(420px, 39vw, 620px);
+  object-fit: cover;
+}
+.split h2 {
+  margin-bottom: 30px;
+}
+.item {
+  border-top: 1px solid #d8d8ce;
+}
+.item button {
+  width: 100%;
+  justify-content: space-between;
+  padding: 21px 0;
+  text-align: left;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.item p {
+  margin: 0 0 22px;
+}
+#about .gold {
+  margin-top: 14px;
+}

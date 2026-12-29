@@ -1,0 +1,63 @@
+footer {
+  border-top: 1px solid #ffffff25;
+  padding-top: 1px;
+}
+@media (max-width: 1050px) {
+  .process ol {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  #contact {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .inquiryIntro {
+    padding: 0;
+  }
+  .inquiryIntro p {
+    max-width: 620px;
+  }
+}
+@media (max-width: 640px) {
+  .fields:not([hidden]),
+  .process ol {
+    grid-template-columns: 1fr;
+  }
+  .process ol {
+    gap: 22px;
+    margin-top: 22px;
+  }
+  .process li {
+    padding: 18px 0 0 46px;
+    position: relative;
+  }
+  .process svg {
+    position: absolute;
+    left: 0;
+    top: 16px;
+    width: 28px;
+  }
+  .process p {
+    margin-top: 8px;
+  }
+  .enquiry {
+    padding: 21px;
+  }
+  .actions .gold {
+    width: 100%;
+    justify-content: center;
+  }
+  .inquiryIntro h2 {
+    font-size: 2.65rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .process li {
+    transition:
+      opacity 0.6s,
+      transform 0.75s;
+  }
+  .review {
+    animation: easeIn 0.3s ease-out;
+  }
+}

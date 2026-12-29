@@ -1,0 +1,17 @@
+/* Full-width sections use a single content gutter. */
+main {padding:0}
+main > section,#projects {padding:clamp(36px,4vw,68px) var(--edge)}
+#projects{background:#f7f6f2}
+#services{background:#202d2d;color:#faf9f5;border:0}
+#services .eyebrow,#services .ask,#services .item svg{color:var(--gold)}
+#services .item{border-color:#ffffff36}
+#services .item p{color:#d6deda}
+#services .item button{padding-block:17px}
+#services .item button:hover,#services .ask:hover{color:var(--gold)}
+#services .ask{margin-bottom:17px}
+.process{background:#e9e5dc;border:0}
+.process ol{margin-top:30px}
+.process li{padding-top:20px}
+.process svg{margin-bottom:15px}
+#about{border:0;background:#f9f8f4}
+#about>img{height:clamp(380px,33vw,510px)}

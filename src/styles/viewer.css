@@ -1,0 +1,59 @@
+dialog {
+  background: #151a1c;
+  color: white;
+  width: min(95vw, 1100px);
+  max-height: 94svh;
+  max-width: 96vw;
+}
+dialog::backdrop {
+  background: #04080ceb;
+  backdrop-filter: blur(6px);
+}
+article {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 10px 20px 15px;
+  gap: 10px;
+}
+article h3 {
+  font-size: clamp(1.35rem, 2vw, 2.3rem);
+  margin: 0;
+}
+article .row {
+  gap: 0;
+}
+.stage {
+  grid-column: 1/-1;
+  height: 64svh;
+  overflow: auto;
+  background: #101416;
+  overscroll-behavior: contain;
+  scrollbar-color: #9e947d #191d1c;
+  scrollbar-width: thin;
+}
+.stage img {
+  pointer-events: none;
+  user-select: none;
+  object-fit: contain;
+  height: 100%;
+  width: 100%;
+}
+article button {
+  padding: 10px;
+}
+article button:hover {
+  color: var(--gold);
+}
+article button:disabled {
+  opacity: 0.35;
+}
+.zoom button:nth-child(2) {
+  width: 74px;
+  justify-content: center;
+}
+article .gold {
+  font-size: 0.9rem;
+  padding: 12px 16px;
+  justify-content: center;
+}

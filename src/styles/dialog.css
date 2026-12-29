@@ -1,0 +1,26 @@
+dialog {
+  width: min(92vw, 490px);
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: var(--paper);
+}
+dialog::backdrop {
+  background: #08100fe3;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+article {
+  padding: 5px 24px 24px;
+}
+article .row button:last-child {
+  margin-left: auto;
+}
+article .crop {
+  max-width: min(100%, 42vh);
+  margin: auto;
+}
+article h3 {
+  margin-top: 24px;
+}

@@ -1,0 +1,98 @@
+main,
+footer {
+  padding: 0 var(--edge);
+}
+main section {
+  padding: 85px 0;
+}
+#projects {
+  padding-top: 68px;
+}
+h2 {
+  font-size: clamp(3rem, 4.4vw, 5.3rem);
+  margin: 18px 0 0;
+}
+.toggle {
+  display: flex;
+  border: 1px solid #d5d4cb;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.toggle button,
+article button {
+  padding: 12px;
+}
+.toggle [aria-pressed="true"] {
+  background: var(--ink);
+  color: #fff;
+}
+.grid,
+.list {
+  margin-top: 35px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2vw;
+}
+.project {
+  text-align: left;
+  display: block;
+  position: relative;
+}
+.frame {
+  overflow: hidden;
+  background: #ddd;
+}
+.crop {
+  display: block;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+.crop img {
+  position: absolute;
+  max-width: none;
+}
+.grid .frame {
+  aspect-ratio: 1.2;
+  display: grid;
+  align-items: center;
+}
+.grid .crop {
+  min-height: 100%;
+  transition: transform 0.45s;
+}
+.project:hover .crop {
+  transform: scale(1.035);
+}
+.grid svg {
+  position: absolute;
+  right: 0;
+  bottom: 35px;
+}
+h3 {
+  font-size: clamp(1.6rem, 2.1vw, 2.6rem);
+  letter-spacing: -0.025em;
+}
+.grid h3 {
+  margin: 23px 23px 7px 0;
+}
+.project small {
+  color: #646860;
+  font-size: 0.91rem;
+}
+.list .project {
+  display: flex;
+  gap: 4%;
+  width: 100%;
+  padding: 24px 0;
+  border-top: 1px solid #d8d8ce;
+}
+.list .frame {
+  width: 17%;
+  flex: none;
+}
+.list svg {
+  margin-left: auto;
+}

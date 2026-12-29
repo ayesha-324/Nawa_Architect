@@ -1,0 +1,76 @@
+/* Drawing desk and portfolio */
+#home:before {
+  background:
+    linear-gradient(90deg, #080f14e0 0%, #101519a8 36%, #13161b22 82%),
+    linear-gradient(#0009, transparent 30%, transparent 63%, #090d13c9);
+}
+.back {
+  object-position: 50% 51%;
+}
+.filters,
+.zoom,
+.pitch {
+  display: flex;
+  align-items: center;
+}
+.filters {
+  gap: clamp(16px, 3vw, 42px);
+  margin-top: 28px;
+  border-bottom: 1px solid #cecac1;
+}
+.filters button {
+  font-size: 0.94rem;
+  padding: 12px 0;
+  border-bottom: 2px solid transparent;
+  color: #565a55;
+}
+.filters [aria-pressed="true"] {
+  color: #725027;
+  font-weight: 700;
+  border-color: #966938;
+}
+.grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  row-gap: 45px;
+}
+.grid.drawings {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.grid .frame {
+  aspect-ratio: 4/5;
+  display: block;
+}
+.grid .art {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.grid h3 {
+  font-size: clamp(1.35rem, 1.82vw, 2.25rem);
+}
+.grid .project:first-child .art {
+  object-position: 52% center;
+}
+.list .art {
+  width: 100%;
+  height: auto;
+}
+.list .frame {
+  max-width: 150px;
+}
+.list h3 {
+  margin-bottom: 9px;
+}
+.project .art {
+  transition: transform 0.8s cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+.project:hover .art {
+  transform: scale(1.045);
+}
+.grid.combined .project:nth-last-child(-n + 2) {
+  grid-column: span 2;
+}
+.grid.combined .project:nth-last-child(-n + 2) .frame,
+.grid.drawings .frame {
+  aspect-ratio: 1.55;
+}

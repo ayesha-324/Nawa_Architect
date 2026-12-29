@@ -1,0 +1,65 @@
+/* Keep the inquiry and its review at the same readable width. */
+#contact > .enquiry {
+  width: min(100%, 590px);
+  justify-self: center;
+  padding: clamp(22px, 2.2vw, 34px);
+  background: #f8f6ef;
+  border: 1px solid #ddceaf;
+  border-radius: 12px;
+  box-shadow: 0 12px 36px #0a131329;
+  container-type: inline-size;
+}
+.enquiry .formTitle, .enquiry .review h3 {
+  font-size: 2rem;
+  color: #1c302e;
+  margin: 0;
+  padding: 3px 0 14px;
+  border-bottom: 1px solid #d9d3c5;
+}
+.enquiry .fields:not([hidden]) {
+  gap: 15px 18px;
+}
+.enquiry label { min-width: 0; color:#253633; font-size: .875rem; }
+.enquiry .optional { color:#636761; font-weight:450; }
+.enquiry :is(input, textarea, select) {
+  min-width:0;
+  border-radius: 6px;
+  border-color:#d2cfc5;
+  margin-top:6px;
+  padding:10px 12px;
+  transition: border-color .18s, box-shadow .18s;
+}
+.enquiry :is(input,select) {height:45px;}
+.enquiry .pick select { padding-right: 36px; }
+.enquiry :is(input,textarea,select):focus {
+  border-color:#987443;
+  outline:0;
+  box-shadow:0 0 0 3px #bd93522e;
+}
+.enquiry textarea { min-height:84px; line-height:1.45; }
+.enquiry .actions { gap:14px; }
+.enquiry .actions .gold {
+  border-radius:6px;
+  padding:14px 21px;
+  justify-content:center;
+}
+.enquiry .fields .gold { background:#213c38; color:#fffaf1; }
+.enquiry .fields .gold:hover {background:#30544e;}
+.enquiry .actions small { font-size:.84rem; line-height:1.5; }
+@media (min-width: 901px) {
+  #contact {grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); column-gap:clamp(30px,5vw,88px)}
+  #contact > .inquiryIntro {width:min(100%,545px);justify-self:end}
+  #contact > .enquiry {justify-self:start}
+}
+@media (max-width:900px) {
+  #contact > .inquiryIntro {width:min(100%,590px);justify-self:center}
+}
+@media (max-width:640px) {
+  #contact > .enquiry {padding:20px 16px;border-radius:9px}
+}
+@container (max-width:415px) {
+  .enquiry .fields:not([hidden]) {grid-template-columns:1fr;gap:13px}
+  .enquiry .actions .gold {width:100%}
+  .enquiry .actions small {text-align:center}
+  .enquiry .actions {justify-content:center;gap:10px}
+}

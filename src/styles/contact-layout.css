@@ -1,0 +1,57 @@
+#contact{
+  --contactEdge:max(4vw,(100% - 1520px)/2);
+  padding:clamp(36px,4vw,64px) var(--contactEdge);
+  gap:34px 4%;
+  grid-template-columns:minmax(0,43fr) minmax(0,53fr);
+  align-items:center
+}
+.inquiryIntro{padding:0}
+.inquiryIntro p{max-width:490px;margin:18px 0 22px}
+.enquiry{padding:clamp(22px,2.3vw,38px)}
+.fields:not([hidden]){gap:17px}
+.weekly{margin-top:26px;border-block:1px solid #ffffff38;scroll-margin-top:32px}
+.weekly summary{list-style:none;display:flex;align-items:center;gap:14px;cursor:pointer;padding:17px 0}
+.weekly summary::-webkit-details-marker{display:none}
+.weekly summary:hover strong,.liveState,.weekly tr[aria-current],.studioMap a{color:var(--gold)}
+.weekly summary>svg:last-child{transition:transform .22s}
+.weekly[open] summary>svg:last-child{transform:rotate(180deg)}
+.scheduleLabel{display:grid;gap:5px}
+.scheduleLabel span,.liveState{font-size:.89rem}
+.scheduleLabel span{color:#dae1df}
+.liveState{margin-left:auto;white-space:nowrap}
+.weekly table{border-collapse:collapse;width:100%;font-size:.91rem}
+.weekly tr{border-top:1px solid #ffffff25}
+.weekly th,.weekly td{font-weight:450;padding:8px 0;text-align:left}
+.weekly td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.weekly tr[aria-current]>*{font-weight:750}
+.visit{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,43fr) minmax(0,53fr);gap:4%;align-items:center;padding-top:34px;border-top:1px solid #ffffff33}
+.studioProfile{scroll-margin-top:32px}
+.studioProfile h3{color:var(--gold)}
+.studioProfile p{line-height:1.62;color:#edf0eb;margin:15px 0 0}
+.studioMap{min-width:0;display:grid;gap:14px}
+.studioMap>.mapLinks{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.studioMap address{font-size:.92rem;font-style:normal;line-height:1.6}
+.studioMap a{font-size:.94rem;font-weight:650}
+.studioMap a:hover{color:white}
+@media(max-width:900px){
+ #contact,.visit{grid-template-columns:1fr;gap:25px}
+ .visit{padding-top:26px}
+ .inquiryIntro p{max-width:none}
+}
+@media(max-width:720px){
+ #about>img{height:245px}
+ .split{gap:25px}
+ .process ol{gap:20px}
+ #contact{padding-inline:5vw}
+ .enquiry{padding:19px}
+ .weekly summary{gap:9px}
+ .scheduleLabel span,.liveState{font-size:.82rem}
+}
+@media(max-width:450px){
+ .weekly summary{display:grid;grid-template-columns:1fr auto auto}
+ .weekly summary>svg:first-child{display:none}
+ .scheduleLabel span{font-size:.8rem}
+ .weekly td,.weekly th{font-size:.85rem}
+}
+@media(prefers-reduced-motion:reduce){.weekly summary>svg:last-child{transition:none}}
+

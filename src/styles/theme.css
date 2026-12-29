@@ -1,0 +1,114 @@
+/* NAWA studio identity */
+:root {
+  --ink: #191c1b;
+  --gold: #e5c292;
+  --paper: #faf9f5;
+}
+#home {
+  overflow: hidden;
+  min-height: clamp(700px, 100svh, 1150px);
+}
+#home:before {
+  background:
+    linear-gradient(
+      90deg,
+      #070e15cc,
+      rgba(8, 14, 21, 0.56) 33%,
+      transparent 74%
+    ),
+    linear-gradient(#060d1a7a, transparent 32%, transparent 63%, #070d13cf);
+}
+.back {
+  transform: translate3d(0, var(--drift, 0px), 0);
+}
+header {
+  height: 104px;
+  border-color: #fff3;
+}
+.brand img {
+  width: 62px;
+}
+.brand span {
+  font-family: "Newsreader Variable", serif;
+  font-weight: 440;
+  font-size: 2rem;
+  letter-spacing: 0.13em;
+  padding-top: 7px;
+}
+.brand small {
+  font-family: "Manrope Variable", sans-serif;
+  letter-spacing: 0.41em;
+  margin-top: 1px;
+  font-size: 0.68rem;
+}
+.outline,
+.gold {
+  border-radius: 2px;
+  letter-spacing: 0.025em;
+  font-weight: 650;
+}
+.gold {
+  padding: 18px 33px;
+  background: linear-gradient(110deg, #e9c99c, #dbb57e);
+}
+.gold:hover {
+  transform: translateY(-2px);
+}
+.intro p {
+  max-width: 435px;
+  color: #f4f2ec;
+}
+h1 {
+  font-size: clamp(4.8rem, 7.55vw, 9rem);
+  font-weight: 330;
+  letter-spacing: -0.048em;
+  line-height: 0.97;
+  margin: 34px 0 20px;
+}
+.controls {
+  padding-bottom: 46px;
+}
+.film {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.film .caption {
+  margin-right: 14px;
+  font-weight: 550;
+  letter-spacing: 0.16em;
+}
+.controls .film button {
+  width: clamp(74px, 6.9vw, 122px);
+  height: auto;
+  aspect-ratio: 1.58;
+  overflow: hidden;
+  border: 1px solid #ffffff66;
+  border-radius: 2px;
+  opacity: 0.76;
+}
+.controls .film button[aria-pressed="true"] {
+  border: 2px solid var(--gold);
+  opacity: 1;
+}
+.controls .film button:hover {
+  opacity: 1;
+}
+.film img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.grid .frame {
+  background: #222;
+}
+.project .frame img {
+  filter: saturate(0.8);
+}
+.split > img {
+  object-position: 67% center;
+}
+footer {
+  background: #151b1c;
+}
