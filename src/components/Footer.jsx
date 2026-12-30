@@ -33,9 +33,13 @@ export default function Footer() {
             <Mail />
             nawa.city@gmail.com
           </a>
-          <a href="tel:+923158319151">
+          <a href="tel:03158319151">
             <Phone />
-            +92 315 8319151
+            03158319151
+          </a>
+           <a href="tel:03332436152">
+            <Phone />
+            03332436152
           </a>
         </div>
         <div>
