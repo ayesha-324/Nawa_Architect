@@ -62,9 +62,9 @@ export default function Contact({ choice, setChoice, draft, setDraft }) {
           Tell us what you want to build and how you plan to use the space. If
           you know your plot dimensions, include them below.
         </p>
-        <a href="tel:+923158319151">
+        <a href="tel:03158319151 ">
           <Phone size={18} />
-          +92 315 8319151
+          03158319151 
         </a>
          <a href="tel:03332436152">
           <Phone size={18} />
