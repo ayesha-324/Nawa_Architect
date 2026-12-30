@@ -66,6 +66,10 @@ export default function Contact({ choice, setChoice, draft, setDraft }) {
           <Phone size={18} />
           +92 315 8319151
         </a>
+         <a href="tel:03332436152">
+          <Phone size={18} />
+          03332436152
+        </a>
         <a href="mailto:nawa.city@gmail.com">
           <Mail size={18} />
           nawa.city@gmail.com
