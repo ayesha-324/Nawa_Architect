@@ -39,7 +39,7 @@ export default function Footer() {
           </a>
            <a href="tel:03332436152">
             <Phone />
-            03332436152(Jazz)
+            03332436151(Jazz)
           </a>
         </div>
         <div>
